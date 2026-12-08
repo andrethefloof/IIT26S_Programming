@@ -1,5 +1,6 @@
 ## Weekly Tasks:
 
+| Folders | Tasks |
 | [Week 1](Week1/) | [T1](Week1/A1_T1.py) • [T2](Week1/A1_T2.py) • [T3](Week1/A1_T3.py) • [T4](Week1/A1_T4.py) • [T7](Week1/A1_T7.py) |
 | [Week 2](Week2/) | [T1](Week2/A2_T1.py) • [T2](Week2/A2_T2.py) • [T3](Week2/A2_T3.py) • [T4](Week2/A2_T4.py) • [T7](Week2/A2_T7.py) |
 | [Week 3](Week3/) | [T1](Week3/A3_T1.py) • [T2](Week3/A3_T2.py) • [T3](Week3/A3_T3.py) • [T4](Week3/A3_T4.py) • [T7](Week3/A3_T7.py) |
